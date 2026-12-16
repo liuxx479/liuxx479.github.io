@@ -38,4 +38,4 @@ Libre Caslon Text is self-hosted with its SIL Open Font License in `fonts/OFL.tx
 - Instagram: @jiasimulated.
 - Mentoring entries show the next position after an arrow, with later roles appended as “; now …” where applicable. Wording was vetted by Jia: faculty, PD, and PhD labels are concise, while verified named fellowships retain their specific titles; Akira’s GMO role and Geoffrey’s U Chicago PhD are shown as their next positions. Career text is smaller, muted, and unlinked.
 - Publications is a separate section with Google Scholar, Arxiv, and ADS links. Hiromi Yokoyama and Shan Wang have profile links.
-- The Skies & Universes acknowledgment appears in small text at the bottom of the footer.
+- The footer groups email and @jiasimulated together, with image credits, update date, and the Skies & Universes acknowledgment in one compact block. The hero uses a larger centered headline; affiliation appears beside Cosmologist in the header.

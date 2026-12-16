@@ -25,3 +25,18 @@
 #mentoring .mentoring-note{font:12px/1.65 var(--sans);color:#62616b;margin-bottom:20px;max-width:760px}
 #mentoring .mentees li{padding:4px 0}.next-position{font:13px/1.65 var(--sans);color:#62616b}
 @media(min-width:761px) and (max-width:1100px){nav{gap:14px}nav a{font-size:12px}.site-header{padding-left:25px;padding-right:25px}}
+
+/* A centered, typographic hero with a compact identity and unified credits. */
+.wordmark .identity-line{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;margin-top:9px;letter-spacing:0;text-transform:none;white-space:normal}
+.wordmark .identity-line span{display:inline;margin:0;font:10px/1.5 var(--sans);color:var(--muted);letter-spacing:0;text-transform:none}
+.wordmark .identity-line .profession{letter-spacing:1.6px;text-transform:uppercase}
+.header-affiliation{border-left:1px solid var(--line);padding-left:10px}
+.hero-content{display:flex;align-items:center;justify-content:center;height:100%;max-width:1400px;padding:50px 35px 120px;text-align:center}
+.hero h1{max-width:1200px;margin:0;font-size:clamp(52px,7.3vw,112px);line-height:1.12;letter-spacing:-2.8px;text-shadow:0 2px 22px #07051055}
+.hero h1 span,.hero h1 em{display:block}.hero h1 em{font-weight:400}
+.hero-shade{background:linear-gradient(0deg,#090712a6,transparent 35%),radial-gradient(ellipse at center,#09071266,#09071240)}
+.site-footer{display:block;padding-top:30px;padding-bottom:40px}
+.site-footer .footer-contact{font-size:14px;margin-bottom:13px;color:var(--ink)}
+.site-footer .footer-credits{font-size:11px;line-height:1.8;max-width:1000px}
+@media(min-width:761px) and (max-width:1250px){.site-header{flex-wrap:wrap;gap:10px}nav{width:100%;justify-content:space-between}}
+@media(max-width:760px){.site-header{gap:12px}.wordmark{max-width:calc(100% - 80px)}.wordmark .identity-line{gap:3px}.wordmark .identity-line .header-affiliation{display:block;width:100%;padding:0;border:0;font-size:10px}.hero{min-height:520px;height:calc(100svh - 110px)}.hero-content{padding:40px 22px 115px}.hero h1{font-size:clamp(41px,8.8vw,65px);line-height:1.18;letter-spacing:-1.3px}.hero-footer{gap:10px}.image-credit{font-size:11px}#change-simulation{font-size:12px;padding:9px 12px}.site-footer .footer-contact{font-size:13px}}
