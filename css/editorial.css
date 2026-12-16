@@ -62,3 +62,8 @@
 #teaching .section-body p,#teaching .entries li{font-size:15px;line-height:1.6;margin-bottom:9px}
 #teaching .entries{margin-bottom:8px}#teaching .entries li{padding:3px 0;margin-bottom:0}
 #research #talks .details-body h3{font-size:17px;margin:10px 0}
+
+/* One compact row per trip, with natural wrapping on small screens. */
+#travel .schedule li{display:block;padding:5px 0;font-size:15px;line-height:1.65}
+#travel .schedule time{display:inline;padding:0;margin-right:12px;font-size:13px;white-space:nowrap}
+#travel .trip-description{display:inline}#travel .status{display:inline;margin:0;font-size:12px}
