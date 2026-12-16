@@ -28,22 +28,20 @@
   change.hidden = false;
   change.addEventListener('click', () => showSimulation((current + 1) % simulations.length));
 
-  const menu = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.cover-menu');
+  const toggle = menu.querySelector('summary');
   const navigation = document.getElementById('navigation');
-  const smallScreen = window.matchMedia('(max-width: 760px)');
-  function resetMenu() {
-    menu.hidden = !smallScreen.matches;
-    navigation.hidden = smallScreen.matches;
-    menu.setAttribute('aria-expanded', String(!navigation.hidden));
-  }
-  resetMenu();
-  smallScreen.addEventListener('change', resetMenu);
-  menu.addEventListener('click', () => {
-    navigation.hidden = !navigation.hidden;
-    menu.setAttribute('aria-expanded', String(!navigation.hidden));
-  });
   navigation.addEventListener('click', event => {
-    if (event.target.closest('a') && smallScreen.matches) resetMenu();
+    if (event.target.closest('a')) menu.open = false;
+  });
+  document.addEventListener('click', event => {
+    if (!menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      toggle.focus();
+    }
   });
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
