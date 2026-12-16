@@ -56,11 +56,12 @@
 .hero-shade{background:linear-gradient(180deg,#09071280,transparent 22%),linear-gradient(0deg,#090712a6,transparent 35%),radial-gradient(ellipse at center,#09071266,#09071240)}
 @media(max-width:760px){.site-header{padding:24px 57px 20px 14px}.site-header .wordmark{max-width:none;font-size:clamp(8px,2.35vw,14px)}.cover-menu{top:14px;right:10px}.cover-menu .menu-toggle{width:36px;height:36px;padding:8px}.hero{height:100svh;min-height:520px}.hero-content{padding-top:85px;padding-bottom:110px}.cover-menu nav{top:44px}}
 
-/* Compact course headings and nested research archives. */
-#teaching .section-body h3{font-size:17px;line-height:1.45;letter-spacing:0;margin:15px 0 5px}
-#teaching .section-body>h3:first-child{margin-top:0}
-#teaching .section-body p,#teaching .entries li{font-size:15px;line-height:1.6;margin-bottom:9px}
-#teaching .entries{margin-bottom:8px}#teaching .entries li{padding:3px 0;margin-bottom:0}
+/* Flat course blocks: title plus quieter dates and details. */
+#teaching .course{margin:0 0 17px}
+#teaching .course-title{font:16px/1.5 Caslon,Georgia,serif;margin:0 0 2px}
+#teaching .course-meta{font:14px/1.65 Caslon,Georgia,serif;color:var(--muted);margin:0}
+#teaching .course-title strong{font-weight:700}
+#teaching .details-body{padding-top:8px}
 #research #talks .details-body h3{font-size:17px;margin:10px 0}
 
 /* One compact row per trip, with natural wrapping on small screens. */
